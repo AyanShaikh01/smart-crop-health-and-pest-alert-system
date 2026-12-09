@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python cache and testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+# Keep only production ML models required by application inference
+/ML/*
+!/ML/models/
+/ML/models/*
+!/ML/models/cotton_efficientnet_b0_fine_tuned.keras
+!/ML/models/cotton_leaf_validator.keras
+!/ML/models/class_names.json

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymongo
+python-dotenv
+cloudinary
+PyJWT
+pwdlib[argon2]
+pydantic[email]
+numpy
+tensorflow
+google-genai
+Pillow

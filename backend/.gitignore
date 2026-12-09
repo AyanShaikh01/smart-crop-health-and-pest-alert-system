@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing and development
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary uploaded files
+uploads/*
+!uploads/.gitkeep
+!.env.example
